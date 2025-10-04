@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SaaSify - Tailwind</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+
+<!-- Navigation -->
+<nav class="bg-white shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16">
+      <div class="flex items-center">
+        <span class="text-xl font-bold text-gray-900">SaaSify</span>
+        <div class="hidden sm:flex sm:space-x-8 ml-6">
+          <a href="#" class="text-gray-900 border-b-2 border-indigo-500 px-1 pt-1 text-sm font-medium">Features</a>
+          <a href="#" class="text-gray-500 hover:text-gray-700 hover:border-gray-300 px-1 pt-1 text-sm font-medium">Pricing</a>
+        </div>
+      </div>
+      <div class="hidden sm:flex items-center">
+        <button class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-md text-sm font-medium">Sign Up</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="bg-gray-50 text-center py-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h1 class="text-4xl font-extrabold text-gray-900 sm:text-5xl">Revolutionize Your Workflow</h1>
+    <p class="mt-3 text-base text-gray-500 sm:text-lg md:text-xl max-w-3xl mx-auto">Our SaaS platform helps teams collaborate better and ship faster.</p>
+    <div class="mt-8 flex justify-center space-x-4">
+      <a href="#" class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-md text-lg font-medium">Get Started</a>
+      <a href="#" class="bg-white text-indigo-600 hover:bg-gray-100 px-6 py-3 rounded-md text-lg font-medium border">Learn More</a>
+    </div>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="py-12 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="lg:text-center">
+      <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Features</h2>
+    </div>
+    <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="relative p-6 bg-gray-50 rounded-lg shadow">
+        <div class="absolute top-0 left-0 h-12 w-12 bg-indigo-500 text-white flex items-center justify-center rounded-md">1</div>
+        <p class="ml-16 text-lg font-medium text-gray-900">Centralized communication</p>
+        <p class="ml-16 mt-2 text-base text-gray-500">Move discussions out of email and into an organized, shared space with threaded conversations, direct messaging, and dedicated channels for specific projects or topics.</p>
+      </div>
+      <div class="relative p-6 bg-gray-50 rounded-lg shadow">
+        <div class="absolute top-0 left-0 h-12 w-12 bg-indigo-500 text-white flex items-center justify-center rounded-md">2</div>
+        <p class="ml-16 text-lg font-medium text-gray-900">Visual project management</p>
+        <p class="ml-16 mt-2 text-base text-gray-500">Provide a visual way to track tasks and workflows with Kanban boards, Gantt charts, or calendars. Teams can easily see project statuses, manage dependencies, and monitor progress.</p>
+      </div>
+      <div class="relative p-6 bg-gray-50 rounded-lg shadow">
+        <div class="absolute top-0 left-0 h-12 w-12 bg-indigo-500 text-white flex items-center justify-center rounded-md">3</div>
+        <p class="ml-16 text-lg font-medium text-gray-900">Unified workspace</p>
+        <p class="ml-16 mt-2 text-base text-gray-500">Serve as a central hub for all team activities by integrating various tools for project management, file sharing, and communication</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="bg-gray-50 py-12">
+  <div class="max-w-7xl mx-auto px-4 text-center sm:px-6 lg:px-8">
+    <h2 class="text-2xl font-bold mb-6">What Our Users Say</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded shadow">
+        <p class="italic">"Absolutely love the UI!"</p>
+        <p class="mt-4 font-semibold">— Jane Doe</p>
+      </div>
+      <div class="bg-white p-6 rounded shadow">
+        <p class="italic">"Boosted our team's productivity."</p>
+        <p class="mt-4 font-semibold">— John Smith</p>
+      </div>
+      <div class="bg-white p-6 rounded shadow">
+        <p class="italic">"Best SaaS tool we've used."</p>
+        <p class="mt-4 font-semibold">— Sarah Lee</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing Cards -->
+<section class="py-12 bg-white">
+  <div class="max-w-7xl mx-auto px-4 text-center">
+    <h2 class="text-2xl font-bold mb-10">Pricing Plans</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="border rounded-lg p-6 shadow-sm">
+        <h3 class="text-lg font-medium">Basic</h3>
+        <p class="mt-2 text-3xl font-bold">$10<span class="text-base font-normal text-gray-500">/mo</span></p>
+        <ul class="mt-4 space-y-2 text-sm text-gray-600">
+          <li>✔ 10 users</li>
+          <li>✔ 5 projects</li>
+          <li>✔ Email support</li>
+        </ul>
+        <button class="mt-6 w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">Sign Up</button>
+      </div>
+      <div class="border rounded-lg p-6 shadow-lg">
+        <h3 class="text-lg font-medium">Pro</h3>
+        <p class="mt-2 text-3xl font-bold">$30<span class="text-base font-normal text-gray-500">/mo</span></p>
+        <ul class="mt-4 space-y-2 text-sm text-gray-600">
+          <li>✔ 50 users</li>
+          <li>✔ Unlimited projects</li>
+          <li>✔ Priority support</li>
+        </ul>
+        <button class="mt-6 w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">Get Started</button>
+      </div>
+      <div class="border rounded-lg p-6 shadow-sm">
+        <h3 class="text-lg font-medium">Enterprise</h3>
+        <p class="mt-2 text-3xl font-bold">$99<span class="text-base font-normal text-gray-500">/mo</span></p>
+        <ul class="mt-4 space-y-2 text-sm text-gray-600">
+          <li>✔ Unlimited users</li>
+          <li>✔ Unlimited everything</li>
+          <li>✔ Dedicated support</li>
+        </ul>
+        <button class="mt-6 w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">Contact Us</button>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Contact Form -->
+<section class="bg-gray-50 py-12">
+  <div class="max-w-2xl mx-auto px-4">
+    <h2 class="text-center text-2xl font-bold mb-6">Contact Us</h2>
+    <form class="space-y-6">
+      <div>
+        <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+        <input type="text" id="name" class="mt-1 block w-full border-gray-300 rounded-md shadow-sm" />
+      </div>
+      <div>
+        <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+        <input type="email" id="email" class="mt-1 block w-full border-gray-300 rounded-md shadow-sm" />
+      </div>
+      <div>
+        <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+        <textarea id="message" rows="4" class="mt-1 block w-full border-gray-300 rounded-md shadow-sm"></textarea>
+      </div>
+      <div class="text-center">
+        <button type="submit" class="bg-indigo-600 text-white px-6 py-2 rounded-md hover:bg-indigo-700">Send Message</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-800 text-white text-center py-6">
+  <p>&copy; 2025 SaaSify. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
+
+</body>
+</html>
